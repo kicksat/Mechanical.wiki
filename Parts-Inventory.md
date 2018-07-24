@@ -4,7 +4,6 @@ Deployer/Burn Wire Testing
 3. DC power supply
 4. Electrical switch (2x)
 5. CubeSat protoboard
-6. 
 
 Required
 1. Battery 
