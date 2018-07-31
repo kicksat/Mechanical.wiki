@@ -4,3 +4,6 @@
 
 36 g: 6 inches / 7.5 V  / burn successful
 
+
+30 g: 6 inches / 7.5 V / burn successful and deployer actuated
+
