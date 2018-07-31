@@ -4,6 +4,5 @@
 
 36 g: 6 inches / 7.5 V  / burn successful
 
-
-30 g: 6 inches / 7.5 V / burn successful and deployer actuated
-
+30 g: 6 inches / 7.5 V / burn successful and deployer actuated / i = ~2.3A
+Was not able to test with given PCB due to poor connection with wire.
