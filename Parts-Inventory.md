@@ -2,12 +2,8 @@ Deployer/Burn Wire Testing
 1. Fly fishing line (6 lb & 20 lb)
 2. Nichrome Wire (22:2:36 g)
 3. DC power supply
-4. Electrical switch (2x)
-5. CubeSat protoboard
-
-Required
-1. Battery 
-2. Electrical clips
+4. CubeSat protoboard
+5. 8V Battery
 
 
 Considerations for Testing
